@@ -5,7 +5,7 @@
 - my Portfolio https://portfolio-raushan.vercel.app/
 
 ## My Profile
-[![LeetCode Profile](https://img.shields.io/badge/-Leetcode-FE7A16?logo=Leetcode&logoColor=white)](https://www.leetcode.com/raushan_k30) [![GeeksForGeeks Profile](https://img.shields.io/badge/-GeeksforGeeks-green?logo=GeeksForGeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/raushan_k30) [![CodeChef Profile](https://img.shields.io/badge/CodeChef-brown?logo=codechef&logoColor=white)](https://www.codechef.com/users/raushanstar) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/raushanstary) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raushanstar) 
+[![LeetCode Profile](https://img.shields.io/badge/-Leetcode-FE7A16?logo=Leetcode&logoColor=white)](https://www.leetcode.com/raushan_k30) [![GeeksForGeeks Profile](https://img.shields.io/badge/-GeeksforGeeks-green?logo=GeeksForGeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/raushan_k30) [![CodeChef Profile](https://img.shields.io/badge/CodeChef-brown?logo=codechef&logoColor=white)](https://www.codechef.com/users/raushanstar) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raushanstar) 
 
 # 💻 Tech Stack:
 
