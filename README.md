@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Raushan Kumar</h1>
 <h3 align="center">Java Full Stack Developer</h3>
 
-- 📫Get in touch **raushandabil@gmail.com**
+- 📫Get in touch **raushanky15@gmail.com**
 - my Portfolio https://portfolio-raushan.vercel.app/
 
 ## My Profile
